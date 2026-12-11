@@ -1,1 +1,1 @@
-HTMLParser==0.0.2
+# HTMLParser==0.0.2  # removed: package is dead or a stdlib backport

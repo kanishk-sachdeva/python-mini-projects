@@ -1,10 +1,10 @@
-utils==1.0.1
+# utils==1.0.1  # removed: package is dead or a stdlib backport
 sumeval==0.2.2
-tensorflow==2.3.0
+tensorflow==2.22.0
 wget==3.2
-sumy==0.8.1
-model==0.6.0
-numpy==1.19.1
+sumy==0.14.0
+# model==0.6.0  # removed: package is dead or a stdlib backport
+numpy==2.5.5
 newspaper==0.1.0.7
-nltk==3.5
-gensim==3.8.3
+nltk==3.10.4
+gensim==4.4.0

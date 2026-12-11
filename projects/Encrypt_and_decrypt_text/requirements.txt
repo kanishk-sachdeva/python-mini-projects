@@ -1,1 +1,1 @@
-pycryptodome==3.9.8
+pycryptodome==4.7.0
