@@ -1,2 +1,2 @@
-PyAudio==0.2.11
-SpeechRecognition==3.8.1
+PyAudio==0.2.14
+SpeechRecognition==3.18.0
